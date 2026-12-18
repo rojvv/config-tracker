@@ -161,7 +161,7 @@
   "quick_reply_messages_limit": 20,
   "upload_premium_speedup_upload": 10,
   "upload_premium_speedup_download": 10,
-  "upload_premium_speedup_notify_period": 3600,
+  "upload_premium_speedup_notify_period": 30,
   "intro_title_length_limit": 32,
   "intro_description_length_limit": 70,
   "business_chat_links_limit": 100,
